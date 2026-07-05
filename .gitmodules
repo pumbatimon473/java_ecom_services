@@ -1,0 +1,12 @@
+[submodule "java_project_ecom"]
+	path = java_project_ecom
+	url = https://github.com/pumbatimon473/java_project_ecom.git
+[submodule "java_ecom_auth_service"]
+	path = java_ecom_auth_service
+	url = https://github.com/pumbatimon473/java_ecom_auth_service.git
+[submodule "java_ecom_cart_service"]
+	path = java_ecom_cart_service
+	url = https://github.com/pumbatimon473/java_ecom_cart_service.git
+[submodule "java_ecom_notification_service"]
+	path = java_ecom_notification_service
+	url = https://github.com/pumbatimon473/java_ecom_notification_service.git
